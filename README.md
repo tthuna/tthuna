@@ -7,5 +7,5 @@ building tools, games and things in rust
 
 **tools & themes**
 
-- [framework-cli](https://github.com/tthuna/framework-cli) - reusable plugin marketplace and agentic workflow harness for Claude Code
+- [kema](https://github.com/tthuna/kema) - reusable plugin marketplace and agentic workflow harness for Claude Code
 - [SSmoothie](https://github.com/tthuna/SSmoothie) - calm dark theme for Steam (Millennium)
